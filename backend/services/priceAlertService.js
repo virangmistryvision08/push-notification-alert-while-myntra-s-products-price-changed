@@ -1,6 +1,5 @@
 const PriceHistory = require("../models/priceHistoryModel");
 const Product = require("../models/productModel");
-const { sendPriceAlertEmail } = require("./emailService");
 const { sendPushAlert } = require("./pushNotificationService");
 
 const checkAndSendPriceAlert = async (productId) => {
